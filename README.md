@@ -1,1 +1,1 @@
-# Gator
+Gator is a robust, terminal-based RSS feed aggregator built with TypeScript and Node.js. It allows users to follow their favorite blogs and news sites, automatically fetch new posts in the background, and browse them directly from the command line.
